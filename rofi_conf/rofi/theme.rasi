@@ -1,0 +1,15 @@
+/* ROUNDED THEME FOR ROFI */
+/* Author: Newman Sanchez (https://github.com/newmanls) */
+
+* {
+    bg0:    #022E40;
+    bg1:    #009A82;
+    bg2:    #009A82;
+    bg3:    #009A82;
+    fg0:    #C6ECE9;
+    fg1:    #C6ECE9;
+    fg2:    #C6ECE9;
+    fg3:    #C6ECE9;
+}
+
+@import "rounded-common.rasi"

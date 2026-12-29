@@ -1,0 +1,133 @@
+/* RASI Theme */
+
+    
+* {
+	background:                      #2D2D39;
+	bordercolor:                     #2D2D39;
+	separatorcolor:                  #2c3746;
+	normal-background:               #2D2D39;
+	normal-foreground:               #6266B7;
+	alternate-normal-foreground:     #2c3746;
+	selected-normal-background:      #6266B7;
+	selected-normal-foreground:      #F8708C;
+	active-background:               #caf6bb;
+	active-foreground:               #f6bbe7;
+	alternate-active-background:     #caf6bb;
+	selected-active-background:      #caf6bb;
+	selected-active-foreground:      #f6bbe7;
+	urgent-background:               #caf6bb;
+	urgent-foreground:               #f6bbe7;
+	alternate-urgent-background:     #2c3746;
+	selected-urgent-background:      #bd88f4;
+	selected-urgent-foreground:      #f0d8a8;
+	alternate-normal-foreground:     @normal-foreground;
+	alternate-urgent-foreground:     @urgent-foreground;
+	alternate-active-foreground:     @active-foreground;
+	foreground:                      @normal-foreground;
+}
+
+* {
+    spacing:    2;
+    border-color: @foreground;
+    background-color: transparent;
+}
+#window {
+    width: 100%;
+    border:     0;
+    padding:    5;
+    background-color: @background;
+    anchor: north;
+    location: north;
+    children: [ horibox ];
+}
+#entry{
+expand: false;
+width: 10em;
+}
+#horibox {
+    border:  0;
+    padding: 2px;
+    orientation: horizontal;
+    children: [ prompt,entry,listview ];
+}
+#message {
+    border:  1px dash 0px 0px ;
+    padding: 2px 0px 0px ;
+    border-color: @separatorcolor;
+}
+#textbox {
+    text-color: @foreground;
+}
+#listview {
+    border-color: @separatorcolor;
+    spacing: 5px;
+}
+#listview {
+    fixed-height: 0;
+    border:       2px dash 0px 0px ;
+    padding:      2px 0px 0px ;
+    layout: horizontal;
+    dynamic: true;
+    width: 10em;
+}
+#element {
+    border: 0;
+}
+#element normal.normal {
+    text-color: @normal-foreground;
+    background-color: @normal-background;
+}
+#element normal.urgent {
+    text-color: @urgent-foreground;
+    background-color: @urgent-background;
+}
+#element normal.active {
+    text-color: @active-foreground;
+    background-color: @active-background;
+}
+#element selected.normal {
+    text-color: @selected-normal-foreground;
+    background-color: @selected-normal-background;
+}
+#element selected.urgent {
+    text-color: @selected-urgent-foreground;
+    background-color: @selected-urgent-background;
+}
+#element selected.active {
+    text-color: @selected-active-foreground;
+    background-color: @selected-active-background;
+}
+#element alternate.normal {
+    text-color: @alternate-normal-foreground;
+    background-color: @alternate-normal-background;
+}
+#element alternate.urgent {
+    text-color: @alternate-urgent-foreground;
+    background-color: @alternate-urgent-background;
+}
+#element alternate.active {
+    text-color: @alternate-active-foreground;
+    background-color: @alternate-active-background;
+}
+#scrollbar {
+    border:  0;
+    width: 4px;
+    padding: 0;
+    handle-color: @normal-foreground;
+}
+#sidebar {
+    border:       2px dash 0px 0px ;
+    border-color: @separatorcolor;
+}
+#button selected {
+    background-color: @selected-normal-background;
+    text-color:       @selected-normal-foreground;
+}
+#inputbar, case-indicator, entry, prompt, button {
+    spacing: 0;
+    text-color:      @normal-foreground;
+}
+element-text {
+ background-color: inherit;
+ text-color: inherit;
+}

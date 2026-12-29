@@ -1,0 +1,9 @@
+configuration{
+history: false;
+display-drun: "Apps: ";
+display-run: "Command: ";
+display-ssh: "SSH: ";
+font: "Source Code Pro Bold Italic 10";
+modi: "run,drun,ssh,keys";
+}
+@theme "~/.config/rofi/theme.rasi"
